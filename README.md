@@ -1,0 +1,7 @@
+## RESPOSTAS DAS QUESTÕES ##
+
+1) As principais consequências negativas foram a falta de padronização visual entre as telas, resultando em botões e campos com tamanhos e estilos diferentes, e a descoberta tardia de erros de navegação. Como a comunicação era proibida, os módulos não se encaixaram perfeitamente na integração final, exigindo muito retrabalho para que o fluxo entre login, catálogo e carrinho fizesse sentido.
+
+2) Os três benefícios principais foram a detecção imediata de erros, que impediu o acúmulo de falhas para o final do projeto; a melhoria na qualidade estética e funcional do aplicativo, já que todos acompanhavam o desenvolvimento em tempo real; e o aumento da confiança da equipe, que trabalhava com a certeza de que cada elemento adicionado estava correto e validado.
+
+3) Em uma situação real de desenvolvimento de uma nova funcionalidade, como um sistema de cupons de desconto, eu aplicaria a integração contínua realizando envios de código diários em vez de esperar a conclusão de todo o módulo. As estratégias incluiriam a realização de testes automatizados a cada pequena alteração para garantir que o novo código não quebre as funções existentes e o uso de uma "folha central" digital (como um repositório compartilhado), onde todos podem visualizar e validar o progresso do trabalho dos colegas constantemente.
